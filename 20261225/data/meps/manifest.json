@@ -1,0 +1,140 @@
+[
+  {
+    "id": "130",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h130ssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-130",
+    "sha256": "c94ffbb82281ba2478841a70383b4bfe43fe52b69108cd63a5e8b22656c6b49b"
+  },
+  {
+    "id": "139",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h139ssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-139",
+    "sha256": "6b308c6d963d57dda9d92a43a2fcac9477f886239e04535d4b9f2ebd25668216"
+  },
+  {
+    "id": "148",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h148ssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-148",
+    "sha256": "54b9e05ce965297d5eb859c3abf7074d3abffe29eedb69b2d6ceea871d19bfb7"
+  },
+  {
+    "id": "156",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h156ssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-156",
+    "sha256": "34622915045cdc8fd2be946cf64faa3f7631180421b5342826afb73f383db158"
+  },
+  {
+    "id": "164",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h164ssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-164",
+    "sha256": "ed64b0618951cf772ff1c5a836bfee6bd1730f4f31c4c0014a41780e7ab5a871"
+  },
+  {
+    "id": "172",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h172ssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-172",
+    "sha256": "d141ad41a8c62e6e3925bf9e586ef9808097e3223c29b662bef6848e31db2ec2"
+  },
+  {
+    "id": "183",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h183ssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-183",
+    "sha256": "0da9e93fc4972b8cf1a38db80797eb773a2aa1c1d548a774afcb5f648ec554fa"
+  },
+  {
+    "id": "193",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h193ssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-193",
+    "sha256": "7dd45b5815dd704ba15fce37f3c7e48dae8636fa30a6e7e05730ef38aad5684b"
+  },
+  {
+    "id": "202",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h202/h202dta.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-202",
+    "sha256": "758f709ae435fda7288f5e91fdd23b8c42c9108bb2c406fe0a3e80f8b9eaf1ea"
+  },
+  {
+    "id": "210",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h210/h210dta.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-210",
+    "sha256": "d626bc7212a671206ef2d6879786780dec399b3031936155511e405880ac1cf6"
+  },
+  {
+    "id": "217",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h217/h217dta.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-217",
+    "sha256": "895b38edf595adad0ddc25a471302e4c3ee7a4bdb26dd671b0ae0c742313c735"
+  },
+  {
+    "id": "118d",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h118dssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-118D",
+    "sha256": "2732f4170406eeb06937fb433eb9da0f3210520c5670c4234742e292051ae913"
+  },
+  {
+    "id": "126d",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h126dssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-126D",
+    "sha256": "ea32bc17029b90502f04e3d3aae156f6db2b0116f78fb465cb2b947476ecc3df"
+  },
+  {
+    "id": "135d",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h135dssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-135D",
+    "sha256": "d5d99a9921a490b94a769b789a03eb90b407f4022150506133f87d22ca487e6b"
+  },
+  {
+    "id": "144d",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h144dssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-144D",
+    "sha256": "1759b68c265dc9c07de245d2e944c6cf7651416b94371dc85a12dbd97b4a5963"
+  },
+  {
+    "id": "152d",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h152dssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-152D",
+    "sha256": "8a84850700e1cfce8cefa98ecd5a516cf55a29bb2d0d053adaa4daddfaf49952"
+  },
+  {
+    "id": "160d",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h160dssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-160D",
+    "sha256": "5e62cdb8c58181a3d6d002c1e4a43121395485ff340d0b0fc06ebd0cb7330759"
+  },
+  {
+    "id": "168d",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h168dssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-168D",
+    "sha256": "c06be2a99fcf6a86f9d4c30bd0afeac33222c748fde828772bae465484a191df"
+  },
+  {
+    "id": "178d",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h178dssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-178D",
+    "sha256": "2c81b8f66727c87b4f19c21aafd7fee03b7b382f931db29f7d8ba9ba928fd86c"
+  },
+  {
+    "id": "188d",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h188dssp.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-188D",
+    "sha256": "d8bf0d34b2997ff24b17492c1acb50436af89f72d3b31ec599734fec6b3b8a22"
+  },
+  {
+    "id": "197d",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h197d/h197ddta.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-197D",
+    "sha256": "4dea320cc44c0a78d647f79dd290780c2d622cab42cee49cf023bacdb77de58a"
+  },
+  {
+    "id": "206d",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h206d/h206ddta.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-206D",
+    "sha256": "0da2a07eb1eabc80bb23b801fd4f4767ac4e4ce2540375877faf7e7364980b8d"
+  },
+  {
+    "id": "213d",
+    "url": "https://meps.ahrq.gov/data_files/pufs/h213d/h213ddta.zip",
+    "detail": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-213D",
+    "sha256": "f26a8c32f5b9bbc250010c2ad3e2937f5215516a8001622e4dd9f38963c685b0"
+  }
+]
